@@ -35,7 +35,7 @@ It provides administrators with an interactive menu for managing Linux user acco
 ## Project Structure
 
 ```text
-User-Management-Toolkit/
+user-management-toolkit/
 ├── usermar.sh
 ├── README.md
 └── logs/
@@ -45,9 +45,9 @@ User-Management-Toolkit/
 ## Installation
 
 Clone the repository:
-
+  
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Pintcate/user-management-toolkit.git
 ```
 
 Enter the project directory:
