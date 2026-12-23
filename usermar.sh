@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # User Management Toolkit
