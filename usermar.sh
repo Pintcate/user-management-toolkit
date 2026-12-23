@@ -158,10 +158,11 @@ do
             echo "========================================"
 
             log_action "Displayed system user accounts."
+            ;;
       
 
          # LIST INACTIVE USERS
-        ("List Inactive Users")
+         "List Inactive Users")
             echo "========================================"
             echo "          INACTIVE USER ACCOUNTS"
             echo "========================================"
